@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>我的兩週旅行</title>
+<title>斯德哥爾摩秋日旅行</title>
 <style>
   :root {
     --ink: #22262a; --ink-soft: #4a5259; --paper: #ffffff; --wash: #f4f5f6; --rule: #d5d9dd;
@@ -78,17 +78,29 @@
     .is-new { outline: 3px solid var(--yellow); }
   }
   @media (max-width: 1000px) { main { grid-template-columns: 1fr; } #timeline { border-left: 0; } header { grid-template-columns: 1fr; } }
+html,body{height:auto;overflow:visible;scroll-padding-top:12px}
+body{display:block;max-width:1260px;margin:auto;padding:0 4%;--ink:#171717;--green:#165b4d;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+a{color:var(--green)}.mast,.mast nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.mast{border-bottom:3px solid;padding:12px 0;margin-bottom:24px}.mast b{font:bold 48px Georgia;letter-spacing:-2px}
+.mast a,.stories a,.lead a{color:inherit;text-decoration:none;font-weight:bold}a:hover{text-decoration:underline}
+.lead{display:grid;grid-template-columns:36% 64%;background:#f3f2ee;align-items:center}.lead>div{padding:9%}.lead img,.stories img{width:100%;object-fit:cover;display:block}.lead img{height:100%;aspect-ratio:1.52}.lead:has(img[hidden]){display:block;background:#133e39;color:white}.lead:has(img[hidden]) small{color:white}img[hidden]{display:none!important}
+h1,h2,h3{font-family:Georgia,"Songti TC","PMingLiU",serif;line-height:1.24}h1{font-size:clamp(36px,4vw,56px);margin:16px 0}.lead p{margin:0 0 24px}.lead a{border-bottom:2px solid;padding-bottom:4px}small{font:bold 12px Arial;letter-spacing:1.5px;color:var(--green)}
+h2{border-top:2px solid;padding-top:12px;margin:34px 0 18px;font-size:26px}.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.stories img{aspect-ratio:1.8;margin-bottom:12px}.stories h3{font-size:22px;margin:7px 0}.stories a:hover h3{text-decoration:underline}
+header{padding:20px 0;border-top:1px solid var(--rule);margin-top:28px}#title{font-weight:bold}main,#mapwrap{display:flex;flex-direction:column}#timeline{order:-1;background:white;border:none;padding:0;overflow:visible}#map,#detail{height:auto;overflow:visible;padding:16px 0}#detail{background:#f5f5f2;padding:16px}#detail p{margin:8px 0}.day{border:0;border-top:1px solid;padding:24px 0;border-radius:0}.day-head{font-size:20px;flex-wrap:wrap}.item{grid-template-columns:118px 1fr auto;padding:16px 0;border-radius:0;border-bottom:1px solid #ddd}.item .k{border:none;background:none;color:var(--green);font-weight:bold}.item .c:after{content:'　＋'}.item[aria-expanded=true] .c:after{content:'　−'}.risk{background:none;border:none;padding:4px 0;color:#555}.stay{padding:12px 0}.jump{display:flex;position:sticky;top:0;background:white;z-index:2;border-bottom:1px solid #ddd}.jump a{flex:1;text-align:center;padding:12px 0;text-decoration:none;font-weight:bold}.jump a:hover{background:#eee}.day{scroll-margin-top:50px}footer{padding:24px 0}button{padding:10px;cursor:pointer}
+@media(max-width:760px){.mast{display:block;padding:8px 0;margin-bottom:14px}.mast b{font-size:38px}.mast nav{gap:4px;font-size:14px}.mast a{padding:9px 0}.lead,.stories{display:flex;flex-direction:column}.lead img{order:-1;height:auto;aspect-ratio:1.6}.lead>div{padding:22px}.lead h1 br{display:none}.lead h1{font-size:clamp(25px,7vw,36px)}.stories a{display:block;border-bottom:1px solid #ddd;padding-bottom:14px}.stories img{float:left;width:36%;aspect-ratio:1.2;margin:0 14px 0 0}.stories h3{font-size:18px}.item{grid-template-columns:1fr auto;font-size:15px}.item span:nth-child(2){grid-column:1/-1;grid-row:2}.item .c{grid-row:1;grid-column:2;white-space:normal}.item .t,.jump{font-size:13px}.day-head{font-size:17px}header{display:block}.sub{margin-bottom:12px}}
 </style>
 </head>
 <body>
-<header>
+<div class="mast"><b>Travel</b><nav><a href="#guide">旅行精選</a><a href="#timeline">每日行程</a><a href="#map">交通地圖</a><a href="#budget">預算</a></nav></div>
+<section class="lead"><div><small>SWEDEN &nbsp; / &nbsp; SEPTEMBER 2027</small><h1>斯德哥爾摩<br>的九個秋日</h1><p>從老城水岸走到南島的湖景步道，跟著肉桂、咖啡與奶油的香氣，找一間喜歡的甜點店，慢慢度過瑞典的午後。</p><a href="#timeline">閱讀九天行程　→</a></div><img src="https://imagedelivery.net/xtVVrgn04XP6bhrBt0jaJQ/8890b138-948f-4da1-e543-9adffd647400/public" alt="斯德哥爾摩老城水岸" onerror="this.hidden=true"></section>
+<section id="guide"><h2>旅行精選</h2><div class="stories"><a href="#day1"><img src="https://www.celebritycruises.com/blog/content/uploads/2024/01/what-is-sweden-known-for-fika.jpg" alt="" onerror="this.hidden=true"><small>DAY 01　/　瑞典味</small><h3>在甜點店停下腳步，來場 Fika</h3></a><a href="#day3"><img src="https://cms.sfv.se/media/xcdbitlo/bild_10_0632_0.jpg?autoorient=true&format=webp&height=751&mode=crop&rxy=0.5&width=1024" alt="" onerror="this.hidden=true"><small>DAY 03　/　博物館</small><h3>走進瓦薩號的船尾雕刻世界</h3></a><a href="#day5"><img src="https://storage.googleapis.com/production_kidzadvizor/public/images/188/1cd18f84-b3f9-46cd-9aa9-16a45cc2bc33.webp" alt="" onerror="this.hidden=true"><small>DAY 05　/　建築</small><h3>沿著湖岸，尋找紅磚市政廳</h3></a></div></section>
+<header id="budget">
   <div>
-    <h1 id="title">我的兩週旅行</h1>
+    <div id="title">斯德哥爾摩</div>
     <div class="sub" id="dates">正在讀 itinerary.js…</div>
   </div>
   <div>
-    <div class="budget-label"><span>總花費 <span id="total">NT$0</span></span><span class="cap" id="cap"></span></div>
-    <div class="meter" id="meter" role="meter" aria-label="總花費和預算上限"><div></div></div>
+    <div class="budget-label"><span>地面預估 <span id="total">NT$0</span></span><span class="cap" id="cap"></span></div>
+    <div class="meter" hidden id="meter" role="meter" aria-label="總花費和預算上限"><div></div></div>
     <div class="rate" id="rate"></div>
   </div>
 </header>
@@ -96,23 +108,20 @@
 <main>
   <div id="mapwrap">
     <div id="map" aria-label="Google 地圖連結">
-      <div class="mymaps">
+      <h2>交通地圖</h2><div class="mymaps">
         <strong>整趟行程的地圖：</strong><button type="button" id="csv">下載 My Maps 匯入檔（CSV）</button>
         <div class="muted">到 <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps</a> 建立新地圖，按「匯入」選這個檔案；位置選 <code>lat</code> 和 <code>lng</code>，標題選 <code>name</code>。改了行程要重新下載、重新匯入。</div>
       </div>
       <div id="legs"></div>
     </div>
-    <div id="detail"><span class="muted">點右邊的行程，這裡會出現它的介紹和 Google 地圖連結。</span></div>
+    <div id="detail" hidden></div>
   </div>
   <aside id="timeline">
-    <div class="legend">
-      <strong>你的 hook 會檢查的五條規則</strong>（數字寫在 CLAUDE.md 的「我的旅行規則」）：
-      <ol><li>時間不重疊</li><li>移動來得及</li><li>總花費不超過預算</li><li>每天走路不超過上限</li><li>每天行程數不超過上限</li></ol>
-    </div>
+    <h2>每日行程</h2><p>瑞典當地時間 · 點選行程查看備註與交通路線</p><nav class="jump"><a href="#day1">9/12</a><a href="#day2">9/13</a><a href="#day3">9/14</a><a href="#day4">9/15</a><a href="#day5">9/16</a><a href="#day6">9/17</a><a href="#day7">9/18</a><a href="#day8">9/19</a><a href="#day9">9/20</a></nav>
     <div id="days"></div>
   </aside>
 </main>
-<footer>
+<footer>照片來源　<a href="https://strawberrytours.com/stockholm/tours/free-sodermalm-tour">封面 · Strawberry Tours</a>　<a href="https://www.celebritycruises.com/blog/what-is-sweden-known-for">甜點 · Celebrity Cruises</a>　<a href="https://www.sfv.se/vara-fastigheter/sverige/stockholms-lan/museer/vasamuseet">瓦薩號 · SFV</a>　<a href="https://stompis.com/sv/barnaktiviteter/stockholms-stadshus-gGLmq">市政廳 · Stompis</a><br>
   地圖連結 <a href="https://developers.google.com/maps/documentation/urls/get-started">Google Maps URLs</a>（不需要金鑰）·
   天氣 <a href="https://open-meteo.com/">Open-Meteo</a>（CC BY 4.0）·
   景點介紹 <a href="https://en.wikivoyage.org/">Wikivoyage</a>（CC BY-SA 4.0）·
@@ -125,7 +134,7 @@ const POLL_MS = 1500;
 const DAY_COLOURS = ["#0068b0", "#008055", "#db6a41", "#7a4fb0", "#b8001d", "#00838f", "#a86b00"];
 const KIND = { sight: "景點", food: "吃", transit: "交通", shop: "購物" };
 const WEEK = "日一二三四五六";
-const COUNTRY = { JP: "日本", KR: "韓國" };
+const COUNTRY = { SE: "瑞典", JP: "日本", KR: "韓國" };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const ntd = (n) => "NT$" + Math.round(n).toLocaleString("en-US");
@@ -206,6 +215,7 @@ function poll() {
       const json = JSON.stringify(t);
       if (json !== lastJson) { const prev = trip; trip = t; lastJson = json; render(prev); }
     }
+    if (location.protocol !== "file:") return;
     window.TRIP_STATUS = undefined;
     load("trip-status.js", (sok) => {
       if (sok && window.TRIP_STATUS) applyStatus(window.TRIP_STATUS);
@@ -257,8 +267,8 @@ function applyStatus(s) {
 
 // ---------- render ----------
 function render(prev) {
-  $("title").textContent = trip.title || "我的兩週旅行";
-  document.title = trip.title || "我的兩週旅行";
+  $("title").textContent = trip.title || "斯德哥爾摩秋日旅行";
+  document.title = trip.title || "斯德哥爾摩秋日旅行";
   const len = trip.length_days || 14;
   $("dates").textContent = `${COUNTRY[trip.country] || trip.country || ""} · ${md(dayDate(1))} – ${md(dayDate(len))} · ${len} 天`;
   const prevKeys = new Set(), prevDays = new Set(), prevCosts = new Map();
@@ -280,7 +290,7 @@ function render(prev) {
     const colour = DAY_COLOURS[(n - 1) % DAY_COLOURS.length];
     const walk = items.reduce((s, it) => s + Number(it.walk_km || 0), 0);
     const dayNew = prev && !prevDays.has(n);
-    html += `<div class="day${dayNew ? " is-new" : ""}" style="--c:${colour}" data-day="${n}">
+    html += `<div class="day${dayNew ? " is-new" : ""}" style="--c:${colour}" id="day${n}" data-day="${n}">
       <div class="day-head"><span>第 ${n} 天 · ${md(date)} · ${esc(d.base || "")}</span><span class="meta">走路 ${walk.toFixed(1)} 公里</span></div>
       ${d.weather_risk ? `<div class="risk">⚠ ${esc(d.weather_risk)}</div>` : ""}
       <div class="wx" id="wx-${n}"></div>`;
@@ -291,7 +301,7 @@ function render(prev) {
       const r = rate(it.currency);
       const local = `${Number(it.cost || 0).toLocaleString("en-US")} ${esc(it.currency)}`;
       const approx = it.currency === "TWD" ? "" : r === undefined ? "（沒有匯率）" : ` ≈ ${ntd(twd(it.cost, it.currency))}`;
-      html += `<div class="item${isNew && !dayNew ? " is-new" : ""}" tabindex="0" data-key="${esc(k)}">
+      html += `<div class="item${isNew && !dayNew ? " is-new" : ""}" role="button" aria-expanded="false" tabindex="0" data-key="${esc(k)}">
         <span class="t">${esc(it.start)}–${esc(it.end)}</span>
         <span><span class="k">${esc(KIND[it.kind] || it.kind)}</span>${esc(it.name)}</span>
         <span class="c">${local}${approx}</span></div>`;
@@ -299,9 +309,21 @@ function render(prev) {
     if (d.stay) html += `<div class="stay">住：${esc(d.stay.name)} · ${Number(d.stay.cost || 0).toLocaleString("en-US")} ${esc(d.stay.currency)}</div>`;
     html += `</div>`;
   }
+  $("detail").hidden = true;
+  $("mapwrap").append($("detail"));
   $("days").innerHTML = html;
   for (const el of document.querySelectorAll(".item")) {
-    const open = () => select(el.dataset.key);
+    const open = () => {
+      const expanded = el.getAttribute("aria-expanded")==="true";
+      document.querySelector('.item[aria-expanded=true]')?.setAttribute("aria-expanded","false");
+      const detail = $("detail");
+      detail.hidden = expanded;
+      if(expanded) return;
+      el.after(detail);
+      el.setAttribute("aria-expanded","true");
+      select(el.dataset.key);
+      el.scrollIntoView({block:"nearest"});
+    };
     el.onclick = open;
     el.onkeydown = (e) => { if (e.key === "Enter") open(); };
   }
@@ -340,6 +362,7 @@ function renderBudget() {
   const total = totals(trip);
   const cap = status && status.caps ? status.caps.budget_twd : null;
   const meter = $("meter");
+  meter.hidden = !cap;
   if (cap) {
     const pct = total / cap;
     meter.firstElementChild.style.width = Math.min(100, pct * 100) + "%";
@@ -350,7 +373,7 @@ function renderBudget() {
   } else {
     meter.firstElementChild.style.width = "0";
     meter.className = "meter";
-    $("cap").textContent = "上限：還沒設定（寫進 CLAUDE.md 之後，檢查程式會把它帶到這裡）";
+    $("cap").textContent = "未含機票";
   }
   countTo(total);
   renderRate();
@@ -397,7 +420,7 @@ function select(key) {
   const maps = hasPos(it) ? " · " + link(placeUrl(it), "在 Google 地圖上看") + (hasPos(prev) ? " · " + link(legUrl(prev, it), `從「${esc(prev.name)}」搭大眾運輸怎麼去`) : "") : "";
   $("detail").innerHTML = `<h3>第 ${esc(n)} 天 ${esc(it.start)}–${esc(it.end)} · ${esc(it.name)}</h3>
     <div class="muted">${esc(KIND[it.kind] || it.kind)} · 走路 ${esc(it.walk_km ?? 0)} 公里${maps}</div>
-    ${it.note ? `<p>${esc(it.note)}</p>` : ""}<div id="voyage"></div>`;
+    ${it.note ? `<p>${esc(it.note.replace(/^https?:\/\/\S+\s*/, ""))}</p>` : ""}<div id="voyage"></div>`;
   if (it.wikivoyage) loadVoyage(it.wikivoyage);
 }
 async function loadVoyage(title) {
@@ -448,14 +471,14 @@ async function loadWeather() {
 // ---------- live exchange rate (Frankfurter) ----------
 function renderRate() {
   if (!trip) return;
-  const cur = trip.country === "KR" ? "KRW" : "JPY";
+  const cur = trip.country === "SE" ? "SEK" : trip.country === "KR" ? "KRW" : "JPY";
   const file = rate(cur);
   let text = `預算用檔案裡的匯率：1 ${cur} = ${file ?? "?"} TWD（${esc(trip.rates_date || "日期未寫")}）`;
   if (liveRates && liveRates[cur]) text += ` · 今天（Frankfurter，${liveRates.date}）：1 ${cur} ≈ ${liveRates[cur].toFixed(4)} TWD`;
   else if (rateNote) text += ` · ${rateNote}`;
   $("rate").textContent = text;
 }
-fetch("https://api.frankfurter.dev/v2/rates?base=TWD&quotes=JPY,KRW")
+fetch("https://api.frankfurter.dev/v2/rates?base=TWD&quotes=SEK")
   .then((r) => r.json())
   .then((rows) => {
     liveRates = { date: rows[0]?.date };
